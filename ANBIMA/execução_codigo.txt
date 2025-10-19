@@ -1,0 +1,27 @@
+Roteiro para preparar o Python e rodar os scripts
+
+1. Instale todas as bibliotecas necessárias
+
+Para que os scripts VNA_anbima.py e PU_anbima.py funcionem corretamente, você precisa instalar algumas bibliotecas Python:
+
+- selenium → automação de navegador e raspagem dos dados;
+
+- requests → download de arquivos da internet;
+
+- pandas → manipulação de dados;
+
+- openpyxl → salvar arquivos Excel (.xlsx).
+
+
+
+No meu caso o caminho é:
+C:/Users/Laura/AppData/Local/Programs/Python/Python313/python.exe -m pip install selenium requests openpyxl pandas
+
+
+2. Dicas extra:
+
+!!!! Certifique-se de ter o ChromeDriver compatível com sua versão do Chrome, pois o Selenium precisa dele. !!!
+
+Sempre use o mesmo Python onde você instalou as bibliotecas, para evitar erros de ModuleNotFoundError.
+
+Para facilitar, você pode criar um ambiente virtual na pasta do projeto e instalar todas as bibliotecas nele, isolando o projeto de outros Python instalados no computador. 
